@@ -8,7 +8,7 @@
 
 ## 1. Orientation
 
-DarkMode is a plain Manifest V2 Firefox WebExtension. A content script reads local settings and marks the document root; static CSS applies inversion; a popup updates settings. The design favors a small local implementation over a site-aware theme engine. This project is not Dark Reader and does not bundle its source.
+DarkMode is a plain Manifest V2 Firefox WebExtension. A content script reads local settings and marks the document root; static CSS applies inversion; a popup updates settings. The design favors a small local implementation over a site-aware theme engine.
 
 ## 2. Stack and repository anatomy
 
@@ -138,7 +138,7 @@ When adding tests, cover default settings, exclusion matching, storage changes, 
 
 ## 18. Licensing and notices
 
-The curated source is marked CC BY-NC 4.0 in `LICENSE`; the file links to the canonical legal code. This is not an OSI-approved open-source license, and Creative Commons does not recommend its licenses for software. Confirm that you hold the necessary rights in every source file and icon before distributing under it. The bundled `darkreader-main` directory is excluded and has its own MIT terms; it is not part of this project copy. No third-party notices are required by the included files as reviewed.
+The curated source is marked CC BY-NC 4.0 in `LICENSE`; the file contains the full canonical legal text. This is not an OSI-approved open-source license, and Creative Commons does not recommend its licenses for software. Confirm that you hold the necessary rights in every source file and icon before distributing under it. No third-party notices are required by the included files as reviewed.
 
 ## 19. Contributing
 

@@ -109,4 +109,4 @@ The project is offered under CC BY-NC 4.0, which permits sharing and adaptation 
 
 ## Acknowledgements
 
-The extension is an independent, minimal WebExtension. Its README states that it does not copy Dark Reader code. No third-party software or font is bundled in this curated copy.
+No third-party software or fonts are bundled in this curated copy.

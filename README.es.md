@@ -109,4 +109,4 @@ El proyecto se ofrece bajo CC BY-NC 4.0, que permite compartir y adaptar con atr
 
 ## Agradecimientos
 
-La extensión es una WebExtension pequeña e independiente. Su README indica que no copia código de Dark Reader. Esta copia curada no incluye software ni fuentes de terceros.
+Esta copia curada no incluye software ni fuentes de terceros.
