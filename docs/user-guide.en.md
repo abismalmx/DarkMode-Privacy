@@ -1,4 +1,4 @@
-# User guide
+# DarkMode Privacy — User guide
 
 **How to read this guide.** Bold text names Firefox controls; `monospace` marks files, values and addresses. Installation and publishing details are in the [README](../README.md).
 

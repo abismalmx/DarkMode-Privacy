@@ -1,4 +1,4 @@
-# Guía de usuario
+# DarkMode Privacy — Guía de usuario
 
 **Cómo leer esta guía.** El texto en negrita nombra controles de Firefox; `monospace` señala archivos, valores y direcciones. La instalación y publicación se explican en el [README](../README.es.md).
 

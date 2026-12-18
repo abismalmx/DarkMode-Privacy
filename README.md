@@ -2,7 +2,7 @@
 
 <img src="docs/assets/logo.png" alt="Logotipo de DarkMode" width="140" height="140" />
 
-# DarkMode — modo oscuro local para Firefox
+# DarkMode Privacy — modo oscuro local para Firefox
 
 [![Firefox](https://img.shields.io/badge/Firefox-WebExtension-orange)](https://www.mozilla.org/firefox/)
 [![License](https://img.shields.io/badge/License-CC--BY--NC--4.0-blue.svg)](LICENSE)
@@ -33,7 +33,7 @@
 
 ## Overview
 
-DarkMode is a Manifest V2 Firefox extension (version 1.0.0) that applies a CSS color inversion to HTTP and HTTPS pages. A popup provides a global switch and a per-host exclusion. Settings use `browser.storage.local`; no server or build step is part of this source checkout.
+DarkMode Privacy is a Manifest V2 Firefox extension (version 1.0.0) that applies a CSS color inversion to HTTP and HTTPS pages. A popup provides a global switch and a per-host exclusion. Settings use `browser.storage.local`; no server or build step is part of this source checkout.
 
 ## What makes it different
 

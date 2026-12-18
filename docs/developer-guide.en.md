@@ -1,4 +1,4 @@
-# Developer guide
+# DarkMode Privacy — Developer guide
 
 **How to read this guide.** Sections 1–7 explain the small extension architecture; sections 8–13 cover absent subsystems and packaging; sections 14–20 document review, contribution and troubleshooting. UI labels are bold; paths and commands use `monospace`.
 
@@ -8,7 +8,7 @@
 
 ## 1. Orientation
 
-DarkMode is a plain Manifest V2 Firefox WebExtension. A content script reads local settings and marks the document root; static CSS applies inversion; a popup updates settings. The design favors a small local implementation over a site-aware theme engine.
+DarkMode Privacy (the add-on name shown in Firefox is DarkMode) is a plain Manifest V2 WebExtension. A content script reads local settings and marks the document root; static CSS applies inversion; a popup updates settings. The design favors a small local implementation over a site-aware theme engine.
 
 ## 2. Stack and repository anatomy
 

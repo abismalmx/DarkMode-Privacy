@@ -1,4 +1,4 @@
-# Guía de desarrollo
+# DarkMode Privacy — Guía de desarrollo
 
 **Cómo leer esta guía.** Las secciones 1–7 explican la arquitectura pequeña de la extensión; las secciones 8–13 cubren subsistemas inexistentes y empaquetado; las secciones 14–20 documentan revisión, contribución y solución de problemas. Las etiquetas de interfaz van en negrita; las rutas y comandos usan `monospace`.
 
@@ -8,7 +8,7 @@
 
 ## 1. Orientación
 
-DarkMode es una WebExtension sencilla para Firefox con Manifest V2. Un script de contenido lee ajustes locales y marca la raíz del documento; CSS estático aplica la inversión; una ventana emergente actualiza los ajustes. El diseño prioriza una implementación local pequeña en vez de un motor de temas que interpreta cada sitio.
+DarkMode Privacy (el nombre del complemento que aparece en Firefox es DarkMode) es una WebExtension sencilla para Firefox con Manifest V2. Un script de contenido lee ajustes locales y marca la raíz del documento; CSS estático aplica la inversión; una ventana emergente actualiza los ajustes. El diseño prioriza una implementación local pequeña en vez de un motor de temas que interpreta cada sitio.
 
 ## 2. Tecnología y estructura del repositorio
 
