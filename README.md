@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/assets/logo.png" alt="Logotipo de DarkMode" width="140" height="140" />
+<img src="docs/assets/logo.png" alt="DarkMode Privacy logo" width="140" height="140" />
 
 # DarkMode Privacy — modo oscuro local para Firefox
 
@@ -8,8 +8,8 @@
 [![License](https://img.shields.io/badge/License-CC--BY--NC--4.0-blue.svg)](LICENSE)
 [![Privacy](https://img.shields.io/badge/Privacy-local%20storage-brightgreen)](#privacy-and-security)
 
-**Aplica un tema oscuro sencillo y permite excluir sitios desde el botón de la extensión.**  
-*Una extensión pequeña que guarda sus preferencias en el almacenamiento local de Firefox.*
+**Apply a simple dark appearance to websites and exclude individual sites from the extension popup.**<br>
+*A lightweight extension that stores its preferences locally in Firefox.*
 
 <p><strong>English</strong> | <a href="README.es.md">Español</a></p>
 <p>📖 <strong>Guía de usuario:</strong> <a href="docs/user-guide.en.md">English</a> • <a href="docs/user-guide.es.md">Español</a><br>💻 <strong>Guía de desarrollo:</strong> <a href="docs/developer-guide.en.md">English</a> • <a href="docs/developer-guide.es.md">Español</a></p>
