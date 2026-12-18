@@ -44,7 +44,7 @@ No Node.js dependency, build system or automated test suite is included. The pac
 | --- | --- |
 | Temporary run | Firefox `about:debugging#/runtime/this-firefox`, load `manifest.json` |
 | Package for AMO | `./scripts/package-amo.sh` |
-| Inspect archive | `unzip -l web-ext-artifacts/DarkMode-0.1.0.zip` |
+| Inspect archive | `unzip -l web-ext-artifacts/DarkMode-1.0.0.zip` |
 
 The script writes a ZIP with extension files at the archive root. AMO validation, signing and review are separate steps. No development server or port is used.
 
@@ -120,7 +120,7 @@ The target is Firefox desktop 115 or newer. The manifest uses `browser_action` a
 ## 16. Release pipeline
 
 1. Review manifest version, permission scope, privacy declaration and listing claims.
-2. Run `./scripts/package-amo.sh` to create `web-ext-artifacts/DarkMode-0.1.0.zip`.
+2. Run `./scripts/package-amo.sh` to create `web-ext-artifacts/DarkMode-1.0.0.zip`.
 3. Upload the ZIP in the AMO Developer Hub; resolve validator issues and provide reviewer testing notes.
 4. Download the signed package after Mozilla processes the submission.
 

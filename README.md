@@ -33,7 +33,7 @@
 
 ## Overview
 
-DarkMode is a Manifest V2 Firefox extension (version 0.1.0) that applies a CSS color inversion to HTTP and HTTPS pages. A popup provides a global switch and a per-host exclusion. Settings use `browser.storage.local`; no server or build step is part of this source checkout.
+DarkMode is a Manifest V2 Firefox extension (version 1.0.0) that applies a CSS color inversion to HTTP and HTTPS pages. A popup provides a global switch and a per-host exclusion. Settings use `browser.storage.local`; no server or build step is part of this source checkout.
 
 ## What makes it different
 
@@ -93,7 +93,7 @@ Uninstalling the extension may remove its browser storage; export or backup is n
 
 ## Status and known limits
 
-This is version 0.1.0. The appearance technique uses full-page inversion, so complex sites may have unexpected colors or image rendering. The repository contains no automated tests, signed package, or release workflow. Internal Firefox pages and other protected documents cannot be modified.
+This is version 1.0.0. The appearance technique uses full-page inversion, so complex sites may have unexpected colors or image rendering. The repository contains no automated tests, signed package, or release workflow. Internal Firefox pages and other protected documents cannot be modified.
 
 ## Documentation
 

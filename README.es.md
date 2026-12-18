@@ -33,7 +33,7 @@
 
 ## Resumen
 
-DarkMode es una extensión para Firefox con Manifest V2 (versión 0.1.0) que aplica una inversión CSS de colores a páginas HTTP y HTTPS. Una ventana emergente ofrece un interruptor global y exclusiones por hostname. La configuración usa `browser.storage.local`; esta copia fuente no requiere servidor ni compilación.
+DarkMode es una extensión para Firefox con Manifest V2 (versión 1.0.0) que aplica una inversión CSS de colores a páginas HTTP y HTTPS. Una ventana emergente ofrece un interruptor global y exclusiones por hostname. La configuración usa `browser.storage.local`; esta copia fuente no requiere servidor ni compilación.
 
 ## Diferencias
 
@@ -93,7 +93,7 @@ Al desinstalar la extensión, Firefox puede borrar sus datos locales; no hay exp
 
 ## Estado y límites
 
-Es la versión 0.1.0. La técnica invierte la página completa, por lo que los sitios complejos pueden mostrar colores o imágenes inesperados. El repositorio no incluye pruebas automatizadas, paquete firmado ni flujo de publicación. No puede modificar páginas internas de Firefox ni otros documentos protegidos.
+Es la versión 1.0.0. La técnica invierte la página completa, por lo que los sitios complejos pueden mostrar colores o imágenes inesperados. El repositorio no incluye pruebas automatizadas, paquete firmado ni flujo de publicación. No puede modificar páginas internas de Firefox ni otros documentos protegidos.
 
 ## Documentación
 

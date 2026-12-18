@@ -44,7 +44,7 @@ No se incluye dependencia Node.js, sistema de compilación ni suite de pruebas a
 | --- | --- |
 | Ejecución temporal | Firefox `about:debugging#/runtime/this-firefox`, cargar `manifest.json` |
 | Empaquetar para AMO | `./scripts/package-amo.sh` |
-| Revisar el archivo | `unzip -l web-ext-artifacts/DarkMode-0.1.0.zip` |
+| Revisar el archivo | `unzip -l web-ext-artifacts/DarkMode-1.0.0.zip` |
 
 El script escribe un ZIP con los archivos de la extensión en la raíz del archivo. La validación, firma y revisión de AMO son pasos separados. No se usa servidor ni puerto de desarrollo.
 
@@ -120,7 +120,7 @@ El objetivo es Firefox de escritorio 115 o posterior. El manifiesto usa `browser
 ## 16. Proceso de publicación
 
 1. Revisa la versión del manifiesto, ámbito de permisos, declaración de privacidad y afirmaciones de la ficha.
-2. Ejecuta `./scripts/package-amo.sh` para crear `web-ext-artifacts/DarkMode-0.1.0.zip`.
+2. Ejecuta `./scripts/package-amo.sh` para crear `web-ext-artifacts/DarkMode-1.0.0.zip`.
 3. Sube el ZIP en el Developer Hub de AMO; resuelve los problemas del validador y añade instrucciones para las pruebas de revisión.
 4. Descarga el paquete firmado cuando Mozilla procese el envío.
 
