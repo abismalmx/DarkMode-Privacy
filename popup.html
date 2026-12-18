@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DarkMode</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <h1>DarkMode</h1>
+      <p id="site" class="site" aria-live="polite">Buscando sitio…</p>
+
+      <label class="control">
+        <span>Modo oscuro global</span>
+        <input id="enabled" type="checkbox" disabled>
+      </label>
+
+      <button id="site-toggle" type="button" disabled>…</button>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+
+      <footer>Preferencias guardadas solo en este navegador.</footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

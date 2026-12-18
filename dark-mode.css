@@ -1,0 +1,41 @@
+html[data-darkmode="on"] {
+  color-scheme: light !important;
+  filter: invert(1) hue-rotate(180deg) !important;
+  background-color: #fff !important;
+}
+
+html[data-darkmode="on"] img,
+html[data-darkmode="on"] video,
+html[data-darkmode="on"] canvas {
+  filter: invert(1) hue-rotate(180deg) !important;
+}
+
+/* Top-layer elements are rendered outside the root filter in some browsers. */
+html[data-darkmode="on"] dialog:modal,
+html[data-darkmode="on"] :fullscreen:not(html) {
+  filter: invert(1) hue-rotate(180deg) !important;
+}
+
+html[data-darkmode="on"] dialog:modal img,
+html[data-darkmode="on"] dialog:modal video,
+html[data-darkmode="on"] dialog:modal canvas,
+html[data-darkmode="on"] :fullscreen:not(html) img,
+html[data-darkmode="on"] :fullscreen:not(html) video,
+html[data-darkmode="on"] :fullscreen:not(html) canvas {
+  filter: invert(1) hue-rotate(180deg) !important;
+}
+
+html[data-darkmode="on"] dialog::backdrop {
+  background: rgb(0 0 0 / 72%) !important;
+}
+
+/* Keep this selector separate so browsers without popover support can parse the stylesheet. */
+html[data-darkmode="on"] :popover-open {
+  filter: invert(1) hue-rotate(180deg) !important;
+}
+
+html[data-darkmode="on"] :popover-open img,
+html[data-darkmode="on"] :popover-open video,
+html[data-darkmode="on"] :popover-open canvas {
+  filter: invert(1) hue-rotate(180deg) !important;
+}
